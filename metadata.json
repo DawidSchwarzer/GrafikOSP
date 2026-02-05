@@ -1,0 +1,7 @@
+{
+  "name": "Grafik OSP Szopienice",
+  "description": "Profesjonalny system zarządzania grafikiem dyżurów i bazą personelu dla Ochotniczej Straży Pożarnej w Szopienicach.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
