@@ -35,7 +35,7 @@ Zaprojektowałem i wdrożyłem system, który:
 Aplikacja jest **aktywnie użytkowana** przez członków OSP Szopienice, zastępując całkowicie poprzedni system oparty na Excelu.
 
 ---
-**Autor:** [Twoje Imię i Nazwisko] – Naczelnik OSP Szopienice
+**Autor:** Dawid Schwarzer – Naczelnik OSP Szopienice
 1. Install dependencies:
    `npm install`
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
